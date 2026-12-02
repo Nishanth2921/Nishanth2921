@@ -1,60 +1,66 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=NISHANTH%20N&fontSize=46&fontAlignY=40&animation=twinkling&fontColor=00F5D4" width="100%" />
-</div>
 
-<div align="center">
-  <a href="https://github.com/Nishanth2921">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5D4&center=true&vCenter=true&width=580&lines=Artificial+Intelligence+%26+Data+Science;Machine+Learning+%26+Deep+Learning;Full-Stack+Software+Development" alt="Typing SVG" />
-  </a>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:bb9af7&height=200&section=header&text=Nishanth%20N&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Header" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nishanth2921&label=PROFILE+VIEWS&color=00F5D4&style=for-the-badge" alt="Profile Views" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Student;Machine+Learning+%26+Deep+Learning;Full-Stack+Developer" alt="Typing SVG" />
+
+<p>
   <a href="https://www.linkedin.com/in/nishanth-n-ba6882335">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Nishanth2921">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=Nishanth2921&label=Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="28" height="28" /> About Me
-
-<img align="right" alt="Coding Animation" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-My name is **Nishanth N**, and I am currently pursuing my degree in **Artificial Intelligence and Data Science**.
-
-I have knowledge of **Python, Java, C++, React, Node.js, and MongoDB**, with a strong focus on **Machine Learning, Deep Learning, and Data Science**. I am a quick learner, adaptable, and always interested in exploring new AI technologies and building data-driven solutions.
-
-<br clear="right"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Brain.png" alt="Brain" width="28" height="28" /> AI, Machine Learning & Data Science
-
-- **Machine Learning:** Supervised & Unsupervised Learning, Regression, Classification, Clustering, Model Evaluation & Hyperparameter Tuning
-- **Deep Learning & Computer Vision:** Artificial Neural Networks (ANNs), Convolutional Neural Networks (CNNs), Image Processing, Real-Time Object & Gesture Recognition
-- **Data Science & Analytics:** Exploratory Data Analysis (EDA), Data Preprocessing, Feature Engineering, Statistical Modeling & Data Visualization
+</div>
 
 ---
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="28" height="28" /> Technical Stack
+## 👨‍💻 About Me
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,cpp,js,tensorflow,pytorch,sklearn,opencv,react,nodejs,express,mongodb,firebase,figma,git,github,vscode&theme=dark" />
-  </a>
-</p>
+- 🎓 Pursuing a degree in **Artificial Intelligence & Data Science**
+- 🧠 Focused on **Machine Learning, Deep Learning & Computer Vision**
+- 🌐 Building full-stack apps with **React, Node.js & MongoDB**
+- 🚀 Quick learner, always exploring new AI technologies and data-driven solutions
 
 ---
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="28" height="28" /> GitHub Analytics
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Frameworks & Libraries**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+
+**Tools & Databases**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nishanth2921&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishanth2921&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nishanth2921&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishanth2921&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -62,9 +68,27 @@ I have knowledge of **Python, Java, C++, React, Node.js, and MongoDB**, with a s
 </div>
 
 <div align="center">
-  <img src="https://pacman-contribution-graph.vercel.app/generate?username=Nishanth2921&theme=github-dark" alt="Pac-Man Contribution Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nishanth2921/Nishanth2921/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
 </div>
 
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+| :-- | :-- |
+| **[Project One](https://github.com/Nishanth2921/repo-name)** | One-line description of what it does. <br> `Python` `TensorFlow` `OpenCV` |
+| **[Project Two](https://github.com/Nishanth2921/repo-name)** | One-line description of what it does. <br> `React` `Node.js` `MongoDB` |
+| **[Project Three](https://github.com/Nishanth2921/repo-name)** | One-line description of what it does. <br> `Python` `scikit-learn` |
+
+---
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+
+<a href="https://www.linkedin.com/in/nishanth-n-ba6882335">
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,100:7aa2f7&height=120&section=footer" width="100%" alt="Footer" />
+
 </div>
