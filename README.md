@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Nishanth%20N&fontSize=46&fontAlignY=38&animation=twinkling&fontColor=00F5D4" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=NISHANTH%20N&fontSize=46&fontAlignY=40&animation=twinkling&fontColor=00F5D4" width="100%" />
 </div>
 
 <div align="center">
@@ -62,5 +62,9 @@ I have knowledge of **Python, Java, C++, React, Node.js, and MongoDB**, with a s
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+  <img src="https://pacman-contribution-graph.vercel.app/generate?username=Nishanth2921&theme=github-dark" alt="Pac-Man Contribution Graph" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
 </div>
