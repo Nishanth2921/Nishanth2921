@@ -1,39 +1,47 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nishanth%20N&fontSize=42&fontAlignY=35&animation=twinkling&fontColor=fff" width="100%" />
+  <h1>Nishanth N</h1>
+  <p><strong>Artificial Intelligence & Data Science | Machine Learning | Full-Stack Development</strong></p>
+  <p>
+    <a href="https://www.linkedin.com/in/nishanth-n-ba6882335">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/Nishanth2921">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=Nishanth2921&label=Profile%20Views&color=0A66C2&style=flat-square" alt="Profile Views" />
+  </p>
 </div>
 
-<div align="center">
-  <a href="https://github.com/Nishanth2921">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=AI+%26+Data+Science+Student;Machine+Learning+%26+Computer+Vision;Full-Stack+Web+Developer" alt="Typing SVG" />
-  </a>
-</div>
+---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+### About Me
 
-<img align="right" alt="Coding Animation" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+I am an **Artificial Intelligence and Data Science** undergraduate focused on building data-driven applications, machine learning models, and scalable web platforms. With a foundation in **Python, Java, C++, and modern JavaScript frameworks**, I bridge the gap between intelligent backend systems and intuitive user interfaces.
 
-- 🔭 **Currently working on:** Machine learning, data science, and computer vision projects
-- 🌱 **Exploring:** Deep Learning, Cloud Computing, and scalable backend architecture
-- 🛠️ **Core stack:** Python, React, Node.js, OpenCV, MongoDB, Figma
-- 📫 **Connect:** [GitHub](https://github.com/Nishanth2921) • [LinkedIn](https://www.linkedin.com/in/nishanth-n-ba6882335)
+---
 
-<br clear="right"/>
+### Core Competencies
 
-### 🧠 AI & Data Science Concepts
+* **Machine Learning:** Supervised & Unsupervised Learning, Regression, Classification, Clustering, Model Evaluation, and Hyperparameter Tuning
+* **Deep Learning & Computer Vision:** Artificial Neural Networks (ANNs), Convolutional Neural Networks (CNNs), Image Processing, and Real-Time Object & Gesture Recognition
+* **Data Science & Analytics:** Exploratory Data Analysis (EDA), Data Preprocessing, Feature Engineering, Statistical Modeling, and Data Visualization
+* **Full-Stack Development:** RESTful API design, database management, and responsive frontend engineering
 
-- **Machine Learning:** Supervised & Unsupervised Learning, Binary Classification, Model Evaluation
-- **Deep Learning & Computer Vision:** Convolutional Neural Networks (CNNs), Image Processing, Real-time Gesture Recognition
-- **Data Science & Analytics:** Exploratory Data Analysis (EDA), Feature Engineering, Data Visualization
-- **Math & Foundations:** Bayesian Probability, Statistical Modeling, Linear Algebra
+---
 
-### 💻 Tech Stack
+### Technical Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,java,cpp,opencv,react,nodejs,express,mongodb,firebase,figma,vscode,git,github" />
+    <img src="https://skillicons.dev/icons?i=py,java,cpp,js,tensorflow,pytorch,sklearn,opencv,react,nodejs,express,mongodb,firebase,figma,git,github,vscode" />
   </a>
 </p>
 
+---
+
+### GitHub Analytics
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Nishanth2921&show_icons=true&theme=github_dark&hide_border=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishanth2921&layout=compact&theme=github_dark&hide_border=true" height="160" alt="Top Languages" />
 </div>
